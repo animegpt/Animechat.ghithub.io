@@ -243,3 +243,9 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 ## #185 "trapped aggressors" (the post-hoc idea from #184), confirmed on 11 other coins, DEV: FAIL
 - D: trapped +12.1bp vs aligned +7.6bp, t 0.36, only 5/11 coins positive, h1 +30 / h2 −14. K3: 6/11, t 0.31.
 - Conclusion: what we saw on BTC/ETH in #184 was noise. Taker flow at the 1h scale adds no tradeable edge to Williams. Trials so far: 350,422.
+
+## Downloads stopped at the user's request ("لا تحمل"). #176 and the old silver data are parked.
+## #186 compression (NR7/inside day) on Williams: FAIL on Holm (BTC/ETH Holm 0.18). ETH alone: P2 coiled +66 vs rest +8bp (p 0.002).
+## #187 compression on 11 other coins: FAIL, but PROBABLE. Pooled coiled +25.5 vs rest −0.8bp (t 2.21, p 0.013),
+   cost ×2 +17.5bp, but only 7/11 coins positive (needed 9) and the 2021-23 half shows −0.9bp. The effect came only from 2018-20.
+   Not a candidate. Trials so far: 350,429.
