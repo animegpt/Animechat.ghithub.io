@@ -165,3 +165,13 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - 2026-11-28 00:48 UTC LIVE: both Williams charts switched to v1.10 (gold 2.0 / BTC 0.6, x4). Compile 0/0; tester 2024-03:
   BTC identical to v1.08; gold same 14 entries, 8 trades slightly better (v1.09 5-min delay). Next live check after the
   Sunday open: "Williams levels ready" ~18:00 NY, "Williams day orders" ~18:05 NY, lot_guard (gold ~0.107, BTC ~0.197).
+- 2026-12-07 #168 Malaysian SNR 2.0 (user's 639-page PDF, PITCHOU.FX). Rules extracted -> snr/SNR_RULES_DRAFT.md;
+  prereg/PREREGISTRATION_168_malaysian_snr.md (32 variants: pairs M->D, W->4H, D->1H, 4H->1H x entry E1/E0 x stop
+  S1/S2 x MTF alignment A0/A1; swap-free costs). code/snr168.py.
+  AUDIT CATCH: first run had a look-ahead (touch-bar close used before that bar closed when the breakout came inside it)
+  -> fake edge (D->1H S2: +17-22bp, Holm 0.004, conf p 0.001). Fixed (results_168_dev_BUGGY_lookahead.json kept).
+  After fix: ALL 32 Holm = 1.0 -> FAIL ("not supported as mechanised"). Best D->1H E0 S2 A1: disc +7.0bp t1.29,
+  conf +8.3bp t1.66 (n.s.). Weekly/monthly: tiny n, noise. 4H->1H ~0 or negative.
+  Lower-TF parts (15m/5m/1m confirmations, 4H->15m, 1H->15m) need minute data: Dukascopy daily M1 files are heavily
+  throttled (8 days in 20 min) -> download stopped. Route: export M1/M5/M15 XAUUSD history from the local MT5.
+  Cumulative trials 350,333.
