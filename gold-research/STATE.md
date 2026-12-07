@@ -286,3 +286,6 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - #195 (prereg) gold Asian dip buyers (long 18:00->02:00 NY after a US-session drop): D0 P1 +5.4bp t4.49 Holm 0.00,
   P2 +2.1bp p 0.03, cost×2 > 0 BUT random-time p 0.24/0.33 and unconditional window = +4.8/+1.6bp -> the gain is the
   plain Asian-hours drift (#164), the dip condition adds ~0.5bp -> FAIL (gate 3). D1 (strong drop) n.s. Cum 350,463.
+- AUDIT X1b: independent re-implementation reproduces gross exactly. #196 prereg written (ONE crypto-vault look for
+  X1b, frozen) — NOT run: X1b failed gate 1, so the vault look is the user's decision. Session summary: #189-#195
+  (#191/#192 cancelled) -> no candidate passed every gate.
