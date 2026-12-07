@@ -213,3 +213,9 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   better". Sleeves: S1 (real-yield sized) 1.80 ~ base; S2 (01:00 window) 0.62 (t 1.04) = weak. Info: 4-sleeve mix with
   BTC/ETH Williams (seen data) Sharpe 2.02, JKM t 0.32. DECISION: keep live as is; no 01:00 sleeve, no RY sizing.
   Gold vault now SPENT for #175 components. Cumulative trials 350,380.
+- 2026-12-07 edge-hunt skill created (.claude/skills/edge-hunt/SKILL.md) + RESEARCH_CHARTER.md (queue).
+- #176 (prereg) Williams on copper/Brent/natgas/Dow/Nikkei/FTSE: data DOWNLOADING (/home/user/lab/dl176.log, Dukascopy
+  throttled). Run when done: write code/newmk176.py (frozen F.williams, costs per prereg, Holm 6, halves 2012-17/18-23).
+- #177 (prereg) Williams on 8 new coins (BNB DOGE ADA LINK DOT AVAX BCH TRX): 0/8 confirm -> "BTC/ETH only".
+  BNB/TRX/ADA/DOGE positive but n.s.; DOT/AVAX/BCH/LINK negative. 10-coin basket Sharpe 0.57, 2024+ ~0. Cum 350,394.
+  Silver download restarted (it had died at 2009-02).
