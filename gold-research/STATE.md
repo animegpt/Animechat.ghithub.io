@@ -231,3 +231,9 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   effect, ~8 trades/yr; US500/NASDAQ vault 2024-26 still clean, but ~22 events = low power). Cum trials 350,406.
 - #182 (prereg) index night effect (long 16:00 -> 09:00 NY, swap-free): US500/NASDAQ ~0 net, random-time p 0.75-0.9 -> FAIL.
   Cumulative trials 350,408. Downloads: dl2.py (404-aware) for #176; silver via dl.py, both heavily throttled.
+
+## #183 pressure & absorption (Binance taker flow), DEV only: FAIL (0/8)
+- Holm: everything ≥ 0.27. A4_BTC: P1 −6.7bp, P2 +32.7bp (t 2.32), so it flips sign between periods. C4_ETH: P1 +23.7bp, P2 −23.8bp, so it reverses.
+- W (Williams + flow): the separation is strong (ETH P1 kept +97bp vs dropped −127bp) but it is ALREADY KNOWN as an exit at the close of the entry hour,
+  so the improvement is small (ETH P1 +16.4bp t 1.76; BTC −1.5bp). Lesson: flow does separate real from absorbed breakouts, but the information arrives too late.
+- Next idea (#184): use the flow BEFORE the touch (the hours that precede the breakout) as a filter at entry, with no lag.
