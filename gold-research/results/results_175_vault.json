@@ -1,0 +1,55 @@
+{
+ "baseline_112": {
+  "months": 34,
+  "mean_bp": 172.88,
+  "t": 3.07,
+  "sharpe": 1.83
+ },
+ "gold_mix": {
+  "months": 34,
+  "mean_bp": 114.52,
+  "t": 3.04,
+  "sharpe": 1.81
+ },
+ "jkm_t": -0.03,
+ "sleeves": {
+  "S1": {
+   "months": 34,
+   "mean_bp": 180.64,
+   "t": 3.03,
+   "sharpe": 1.8
+  },
+  "S2": {
+   "months": 34,
+   "mean_bp": 58.12,
+   "t": 1.04,
+   "sharpe": 0.62
+  },
+  "S3": {
+   "months": 34,
+   "mean_bp": 255.25,
+   "t": 2.02,
+   "sharpe": 1.2
+  },
+  "S4": {
+   "months": 34,
+   "mean_bp": 327.4,
+   "t": 1.59,
+   "sharpe": 0.95
+  }
+ },
+ "mix4_info": {
+  "months": 34,
+  "mean_bp": 137.32,
+  "t": 3.4,
+  "sharpe": 2.02
+ },
+ "jkm_t_mix4": 0.32,
+ "gateA": true,
+ "gateB": false,
+ "verdict": "Williams family works OOS, mix not better",
+ "trades_vault": {
+  "base": 476,
+  "S2": 391
+ }
+}

@@ -208,3 +208,8 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   hold <= 24h; 30 trades recomputed by hand = 0 mismatches (previous-window range, fill price); real-yield obs used are
   >= 2 business days old; cost 0.8bp. VAULT LOOK NOT YET RUN: the permission system asked for the user's explicit OK.
   Run: `cd gold-research/code && python3 mix175.py vault` (ONE look only).
+- #175 VAULT LOOK (user approved, run once, 2024-01..2026-10, 34 months): baseline #112 Sharpe 1.83 (t 3.07, 476 trades);
+  gold mix Sharpe 1.81 (t 3.04), JKM t -0.03 -> gate A pass, gate B FAIL -> verdict "Williams family works OOS, mix not
+  better". Sleeves: S1 (real-yield sized) 1.80 ~ base; S2 (01:00 window) 0.62 (t 1.04) = weak. Info: 4-sleeve mix with
+  BTC/ETH Williams (seen data) Sharpe 2.02, JKM t 0.32. DECISION: keep live as is; no 01:00 sleeve, no RY sizing.
+  Gold vault now SPENT for #175 components. Cumulative trials 350,380.
