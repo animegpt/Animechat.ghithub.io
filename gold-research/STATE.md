@@ -237,3 +237,9 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - W (Williams + flow): the separation is strong (ETH P1 kept +97bp vs dropped −127bp) but it is ALREADY KNOWN as an exit at the close of the entry hour,
   so the improvement is small (ETH P1 +16.4bp t 1.76; BTC −1.5bp). Lesson: flow does separate real from absorbed breakouts, but the information arrives too late.
 - Next idea (#184): use the flow BEFORE the touch (the hours that precede the breakout) as a filter at entry, with no lag.
+
+## #184 pre-breakout flow (filter known at entry): FAIL. The direction was OPPOSITE to the hypothesis
+- Breakouts AGAINST the pre-flow were better on BTC/ETH (e.g. ETH P2 D: kept +9bp vs dropped +68bp). Holm 1.0 for the hypothesis as stated.
+## #185 "trapped aggressors" (the post-hoc idea from #184), confirmed on 11 other coins, DEV: FAIL
+- D: trapped +12.1bp vs aligned +7.6bp, t 0.36, only 5/11 coins positive, h1 +30 / h2 −14. K3: 6/11, t 0.31.
+- Conclusion: what we saw on BTC/ETH in #184 was noise. Taker flow at the 1h scale adds no tradeable edge to Williams. Trials so far: 350,422.

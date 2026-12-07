@@ -1,0 +1,60 @@
+{
+ "D": {
+  "n": 8498,
+  "frac_tr": 0.3,
+  "trapped_bp": 12.1,
+  "aligned_bp": 7.64,
+  "trapped2x_bp": 4.1,
+  "t": 0.36,
+  "p1": 0.36019646833863017,
+  "coins_pos": 5,
+  "per_coin_diff_bp": {
+   "BNB": -14.7,
+   "DOGE": -108.8,
+   "ADA": 58.2,
+   "LINK": 40.8,
+   "DOT": -70.1,
+   "AVAX": -27.4,
+   "BCH": -25.3,
+   "TRX": 38.5,
+   "LTC": -16.0,
+   "SOL": 88.7,
+   "XRP": 51.6
+  },
+  "halves_diff_bp": {
+   "h1": 30.3,
+   "h2": -13.8
+  },
+  "holm": 0.7203929366772603,
+  "PASS": false
+ },
+ "K3": {
+  "n": 8498,
+  "frac_tr": 0.28,
+  "trapped_bp": 11.76,
+  "aligned_bp": 7.88,
+  "trapped2x_bp": 3.76,
+  "t": 0.31,
+  "p1": 0.37639635512009895,
+  "coins_pos": 6,
+  "per_coin_diff_bp": {
+   "BNB": 23.8,
+   "DOGE": -92.9,
+   "ADA": 32.6,
+   "LINK": 62.9,
+   "DOT": -25.2,
+   "AVAX": -24.5,
+   "BCH": 32.7,
+   "TRX": 18.2,
+   "LTC": -25.5,
+   "SOL": 76.3,
+   "XRP": -26.6
+  },
+  "halves_diff_bp": {
+   "h1": 40.2,
+   "h2": -20.0
+  },
+  "holm": 0.7203929366772603,
+  "PASS": false
+ }
+}
