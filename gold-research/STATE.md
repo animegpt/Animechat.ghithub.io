@@ -175,3 +175,10 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   Lower-TF parts (15m/5m/1m confirmations, 4H->15m, 1H->15m) need minute data: Dukascopy daily M1 files are heavily
   throttled (8 days in 20 min) -> download stopped. Route: export M1/M5/M15 XAUUSD history from the local MT5.
   Cumulative trials 350,333.
+- 2026-12-07 #169 (prereg before run) SNR deeper. (a) PREMISE: first touch of a fresh A/V/gap level vs placebo levels
+  (bar mid, same freshness rule), limit at the level, exit +4h/+24h, TFs 1H/4H/D/W: fresh levels hold NO better than
+  placebo (all 8 Holm 1.0; n up to 116k). Silver same. -> the book's core claim is not in the data.
+  (b) Continuation (daily storyline dir + fresh 4H/1H level touch, limit): cont_1H_X2 passed gates 1-3 (disc +3.7bp t2.41
+  Holm 0.03, conf +3.5 t1.89) BUT audit (code/audit169.py): fill needing 1-spread penetration -> disc +1.1 t0.75,
+  conf +2.2 t1.22; cost x2 -> t0.6/1.06; all gain from longs (shorts < 0) = gold drift + touch-fill optimism;
+  silver clean ground -7.7bp (gate 4 fail). VERDICT #169: FAIL. SNR closed on H1. Cumulative trials 350,345.

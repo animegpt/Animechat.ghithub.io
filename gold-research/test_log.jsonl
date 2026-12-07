@@ -18,3 +18,7 @@
 {"id": 168, "what": "Malaysian SNR mechanised dev", "trials_added": 32, "file": "results/results_168_dev.json", "date": "2026-12-07"}
 {"id": 168, "what": "Malaysian SNR mechanised dev", "trials_added": 32, "file": "results/results_168_dev.json", "date": "2026-12-07"}
 {"id": 168, "what": "AUDIT: first run had look-ahead (touch bar close used before the bar closed when breakout happened inside the touch L bar). Buggy run showed P3 S2 Holm 0.004; after fix all 32 Holm=1.0. Buggy results kept in results_168_dev_BUGGY_lookahead.json", "trials_added": 0, "date": "2026-12-07"}
+{"id": 169, "what": "SNR premise + continuation dev", "trials_added": 12, "file": "results/results_169_dev.json", "date": "2026-12-07"}
+{"id": 169, "what": "SNR premise + continuation dev", "trials_added": 12, "file": "results/results_169_dev.json", "date": "2026-12-07"}
+{"id": 169, "what": "SNR premise + continuation silver", "trials_added": 0, "file": "results/results_169_silver.json", "date": "2026-12-07"}
+{"id": 169, "what": "AUDIT cont_1H_X2: penetration-fill disc t0.75 conf t1.22; cost x2 fail; longs only; silver -7.7bp -> FAIL", "trials_added": 0, "date": "2026-12-07"}
