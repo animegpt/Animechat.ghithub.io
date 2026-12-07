@@ -229,3 +229,5 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   long 14:00 day-before -> 14:00 announcement day. US500 P1 +8.6bp (t1.33) P2 +27.5 (t2.61); NASDAQ P1 +2.5 P2 +45.6
   (t3.13); XAU +9.9 / +3.7 n.s. Holm on P1 fails -> FAIL by prereg; positive in all 6 cells -> "probable" (famous
   effect, ~8 trades/yr; US500/NASDAQ vault 2024-26 still clean, but ~22 events = low power). Cum trials 350,406.
+- #182 (prereg) index night effect (long 16:00 -> 09:00 NY, swap-free): US500/NASDAQ ~0 net, random-time p 0.75-0.9 -> FAIL.
+  Cumulative trials 350,408. Downloads: dl2.py (404-aware) for #176; silver via dl.py, both heavily throttled.
