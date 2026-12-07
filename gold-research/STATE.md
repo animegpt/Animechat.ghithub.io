@@ -224,3 +224,8 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - #179 (prereg) weekend BTC -> Monday US500/NASDAQ/XAU: all negative -> FAIL. Cumulative trials 350,401.
 - QUEUE next: #176 when downloaded; silver Williams + GSR; then Deribit DVOL for BTC Williams sizing; gold Monday-open
   after-gap continuation; volume (tick-volume) shocks as information.
+- #180 (prereg) Deribit DVOL sizing for BTC Williams (V1 IV/RV premium, V2 DVOL trend): both worse than plain -> FAIL.
+- #181 (prereg) pre-FOMC drift (FOMC dates parsed from federalreserve.gov -> results/fomc_dates_2012_2026.txt):
+  long 14:00 day-before -> 14:00 announcement day. US500 P1 +8.6bp (t1.33) P2 +27.5 (t2.61); NASDAQ P1 +2.5 P2 +45.6
+  (t3.13); XAU +9.9 / +3.7 n.s. Holm on P1 fails -> FAIL by prereg; positive in all 6 cells -> "probable" (famous
+  effect, ~8 trades/yr; US500/NASDAQ vault 2024-26 still clean, but ~22 events = low power). Cum trials 350,406.
