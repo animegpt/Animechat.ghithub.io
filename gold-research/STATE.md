@@ -201,3 +201,10 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - #174 (prereg) COT gold via publicreporting.cftc.gov (host added to the environment with the user's approval; data in
   /home/user/lab/raw/COT): hedging pressure, liquidity provision (-dMM), crowding extremes: all ~0, Holm 1.0 -> FAIL.
   Cumulative trials 350,379. Next option without the local PC: PAXGUSDT 1m klines from data.binance.vision (2020+).
+- #175 (prereg) MAGIC MIX = S1 Williams #112 sized 1.5/0.5 by real-yield direction (#173) + S2 Williams 01:00-NY window
+  (#171); inverse-vol weights fixed on DEV and pushed BEFORE the vault (S1 0.46 / S2 0.54; results_175_weights.json).
+  DEV (biased): CONF Sharpe 0.44 -> 0.80, mix t 2.11, JKM t 1.29.
+  AUDIT (independent checks, all OK): dev data < 2024; S2 windows end 00:00-01:00 NY (Fri 16:00, no weekend holds),
+  hold <= 24h; 30 trades recomputed by hand = 0 mismatches (previous-window range, fill price); real-yield obs used are
+  >= 2 business days old; cost 0.8bp. VAULT LOOK NOT YET RUN: the permission system asked for the user's explicit OK.
+  Run: `cd gold-research/code && python3 mix175.py vault` (ONE look only).
