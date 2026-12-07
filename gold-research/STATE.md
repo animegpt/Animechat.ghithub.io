@@ -263,3 +263,10 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   +0.38/+0.90. T2 G+B: P1 t 0.74, P2 t 2.03. Gate 1 (Holm P1) FAIL both (0.34) -> "no proven portfolio gain", ⚠️ probable
   (gain positive in both periods, low JKM power on 3 years). Corr G–B 0.04, G–E 0.04, B–E 0.59. Mean weights G .73/B .15/E .12.
   No clean vault exists for these sleeves (all 2024-26 seen) -> only a forward demo could confirm. Cum trials 350,451.
+- #190 (prereg) crypto 13 coins, DEV: X1 cross-sectional momentum (weekly, top/bottom third): X1a L=7: P1 +65bp/wk t1.51,
+  P2 +66 t1.62; X1b L=28: P1 +92bp t2.12 (p 0.018, Holm 0.072 -> gate 1 FAIL), P2 +68 t1.83 p 0.035, placebo p 0.004,
+  cost×2 +89/+65 -> ⚠️ PROBABLE, not a candidate (survivorship caveat: 13 coins are today's survivors).
+  X2 liquidation-cascade reversal: negative (P1 −35bp, P2 −145bp; shorts after up-spikes lose; longs +84bp) -> FAIL.
+  X3 BTC leads alts (enter alts that have not broken yet): P1 +14bp t0.56, P2 −16bp -> FAIL. Cum trials 350,455.
+  Crypto 2024-26 vault was never used for X1 -> still clean; opening would need the user's OK even though gate 1 failed
+  (rules say no -> not requested).
