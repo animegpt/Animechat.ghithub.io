@@ -283,3 +283,6 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   (t −1.8 / −2.3) -> OPPOSITE: high-MAX coins keep winning. Combined with #190 X1b (28d momentum probable), the
   crypto cross-section shows CONTINUATION at 1-28 days. The reversed A/C are post-hoc (seen on DEV) -> only the
   2024-26 crypto vault (never used for these signals) could confirm. Cum trials 350,461.
+- #195 (prereg) gold Asian dip buyers (long 18:00->02:00 NY after a US-session drop): D0 P1 +5.4bp t4.49 Holm 0.00,
+  P2 +2.1bp p 0.03, cost×2 > 0 BUT random-time p 0.24/0.33 and unconditional window = +4.8/+1.6bp -> the gain is the
+  plain Asian-hours drift (#164), the dip condition adds ~0.5bp -> FAIL (gate 3). D1 (strong drop) n.s. Cum 350,463.
