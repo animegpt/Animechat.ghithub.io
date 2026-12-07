@@ -249,3 +249,10 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 ## #187 compression on 11 other coins: FAIL, but PROBABLE. Pooled coiled +25.5 vs rest −0.8bp (t 2.21, p 0.013),
    cost ×2 +17.5bp, but only 7/11 coins positive (needed 9) and the 2021-23 half shows −0.9bp. The effect came only from 2018-20.
    Not a candidate. Trials so far: 350,429.
+
+## #188 six new ideas (20 tests, DEV, no downloads): 0/20 PASS, all Holm 1.0
+- A failed-breakout trap: negative on 5 of 6 markets. B NY first-hour lead → gold: negative. C Asia range break at London (XAU, EURUSD): negative.
+- D pre-NFP: nothing. E day after a shock: no continuation (WTI leans toward reversal, P1 −55bp t −2.2).
+- F turn of the month: positive in BOTH periods for all 3 (US500 +53/+37bp, NASDAQ +51/+44, XAU +23/+22) but t only 1.2-1.5
+  (≈ 84 trades per period). Weak and well known. Not a candidate. Trials so far: 350,449.
+- All 7 ideas from the user's list are done: #186-#188. Only "probable" results; no candidate passed every gate.
