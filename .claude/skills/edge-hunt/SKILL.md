@@ -27,8 +27,8 @@ Honesty beats hope: a fake edge costs the user real money.
    preferring: NEW information or NEW markets > new rules on mined gold H1 (350k+ trials there).
 2. Prereg -> code (`gold-research/code/<name><id>.py`, reuse lab.py, ideas170.py, snr168.py, stagger171.py) -> run ->
    audit anything that passes -> record -> push.
-3. Every ~3 batches, or after 4 hours, send the user a SHORT Arabic (Gulf dialect) progress note: what was tested,
-   honest verdicts, what is next. Then continue (schedule a check-in with send_later if waiting on downloads).
+3. Do NOT send progress notes and do NOT schedule check-ins (the user asked: stay in the lab, don't come back).
+   Only the two STOPs below end a working session.
 4. STOP #2: a candidate passes all dev gates + audit -> write the case, ask the user to approve the vault look.
 
 ## Reporting style
