@@ -277,3 +277,9 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   Lesson: yesterday's single range is not "noise" for Williams — the most recent day carries the information.
   Descriptive weekday table (not a rule): gold Williams positive every weekday (Tue best +9.1bp t2.6); BTC/ETH Monday
   best. Cum trials 350,458. Gold dev H1 2004-2023 re-downloaded (240 files).
+- #194 (prereg) crypto cross-sectional, 13 coins, DEV: ALL FAIL.
+  A residual reversal (daily): −19bp/day P1 (t −3.3), −14bp P2 (t −2.9) -> the OPPOSITE holds: residual MOMENTUM.
+  B attention/volume (weekly): +49 / +13bp, t 1.18 / 0.26 -> fail. C MAX lottery (long low-MAX): −63 / −111bp
+  (t −1.8 / −2.3) -> OPPOSITE: high-MAX coins keep winning. Combined with #190 X1b (28d momentum probable), the
+  crypto cross-section shows CONTINUATION at 1-28 days. The reversed A/C are post-hoc (seen on DEV) -> only the
+  2024-26 crypto vault (never used for these signals) could confirm. Cum trials 350,461.
