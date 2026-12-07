@@ -270,3 +270,5 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   X3 BTC leads alts (enter alts that have not broken yet): P1 +14bp t0.56, P2 −16bp -> FAIL. Cum trials 350,455.
   Crypto 2024-26 vault was never used for X1 -> still clean; opening would need the user's OK even though gate 1 failed
   (rules say no -> not requested).
+- #191 / #192: CANCELLED by the user before running (prereg + code kept, no results, 0 trials). User asked for invention
+  with math instead -> #193 (HAR-style forecast range for Williams levels) + descriptive weekday/month table.
