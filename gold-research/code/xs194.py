@@ -35,9 +35,9 @@ def panel():
     return C, Q, first
 
 
-def run(C, times, signal, hold, universe, first, good_high, order=None, costmult=1.0):
-    """signal(t0) -> Series over coins (NaN = not eligible). good_high: long the highest third if True."""
-    wprev = pd.Series(0.0, index=COINS); out = []
+def prep(C, times, signal, hold, universe, first, good_high):
+    """precompute per rebalance: eligible coins, signal, forward return (all info at t0 except fwd)."""
+    picks = []
     for t0 in times:
         t1 = t0 + pd.Timedelta(days=hold)
         if t1 not in C.index: continue
@@ -45,13 +45,23 @@ def run(C, times, signal, hold, universe, first, good_high, order=None, costmult
         el = [c for c in universe if (t0 - first[c]).days >= 90 and np.isfinite(s.get(c, np.nan))
               and np.isfinite(C.at[t0, c]) and np.isfinite(C.at[t1, c])]
         if len(el) < 6: continue
-        k = len(el) // 3; v = s[el].values
-        o = order(len(el)) if order is not None else np.argsort(v)
-        lo = [el[i] for i in o[:k]]; hi = [el[i] for i in o[-k:]]
+        picks.append((t0, np.array([COINS.index(c) for c in el]), s[el].values.astype(float),
+                      (C.loc[t1, el] / C.loc[t0, el] - 1).values.astype(float)))
+    return picks
+
+
+CST = np.array([COST[c] for c in COINS])
+
+
+def run(picks, good_high, rng=None, costmult=1.0):
+    wprev = np.zeros(len(COINS)); out = []
+    for (t0, ix, v, fwd) in picks:
+        n = len(ix); k = n // 3
+        o = rng.permutation(n) if rng is not None else np.argsort(v, kind="stable")
+        lo, hi = o[:k], o[-k:]
         lng, sht = (hi, lo) if good_high else (lo, hi)
-        w = pd.Series(0.0, index=COINS); w[lng] = 0.5 / k; w[sht] = -0.5 / k
-        fwd = C.loc[t1, el] / C.loc[t0, el] - 1
-        g = float((w[el] * fwd).sum()); cst = costmult * float(sum(abs(w[x] - wprev[x]) * COST[x] / 2 for x in COINS))
+        w = np.zeros(len(COINS)); w[ix[lng]] = 0.5 / k; w[ix[sht]] = -0.5 / k
+        g = float((w[ix] * fwd).sum()); cst = costmult * float((np.abs(w - wprev) * CST / 2).sum())
         out.append((t0, g, g - cst)); wprev = w
     return pd.DataFrame(out, columns=["t", "gross", "net"]).set_index("t")
 
@@ -77,14 +87,14 @@ if __name__ == "__main__":
     rng = np.random.default_rng(194)
     C, Q, first = panel(); ID = ideas(C, Q, first); res = {}
     for nm, kw in ID.items():
-        R1 = run(C, first=first, **kw); R2 = run(C, first=first, costmult=2.0, **kw)
+        gh = kw.pop("good_high"); pk = prep(C, first=first, good_high=gh, **kw)
+        R1 = run(pk, gh); R2 = run(pk, gh, costmult=2.0)
         r = {**pstats(R1.net), "gross_bp": {pn: v["bp"] for pn, v in pstats(R1.gross).items()},
              "cost_x2": {pn: v["bp"] for pn, v in pstats(R2.net).items()}}
-        m = R1.index >= list(P.values())[0][0]; real = R1.gross[m].mean()
-        nsim = 300 if nm == "A" else 2000; sims = []
-        for _ in range(nsim):
-            Rs = run(C, first=first, order=lambda n: rng.permutation(n), **kw); sims.append(Rs.gross[Rs.index >= list(P.values())[0][0]].mean())
-        r["placebo_p"] = float((np.sum(np.array(sims) >= real) + 1) / (nsim + 1)); r["n_periods"] = int(m.sum())
+        p0 = list(P.values())[0][0]; m = R1.index >= p0; real = R1.gross[m].mean(); sims = []
+        for _ in range(2000):
+            Rs = run(pk, gh, rng=rng); sims.append(Rs.gross[Rs.index >= p0].mean())
+        r["placebo_p"] = float((np.sum(np.array(sims) >= real) + 1) / 2001); r["n_periods"] = int(m.sum())
         r["sharpe_ann"] = round(float(R1.net[m].mean() / R1.net[m].std() * np.sqrt(365 / kw["hold"])), 2)
         res[nm] = r; print(nm, json.dumps(r), flush=True)
         R1.to_csv(f"{lab.HERE}/results/series_194_{nm}{'_vault' if VAULT else ''}.csv")
