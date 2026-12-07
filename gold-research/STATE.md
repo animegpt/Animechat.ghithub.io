@@ -181,4 +181,4 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   (b) Continuation (daily storyline dir + fresh 4H/1H level touch, limit): cont_1H_X2 passed gates 1-3 (disc +3.7bp t2.41
   Holm 0.03, conf +3.5 t1.89) BUT audit (code/audit169.py): fill needing 1-spread penetration -> disc +1.1 t0.75,
   conf +2.2 t1.22; cost x2 -> t0.6/1.06; all gain from longs (shorts < 0) = gold drift + touch-fill optimism;
-  silver clean ground -7.7bp (gate 4 fail). VERDICT #169: FAIL. SNR closed on H1. Cumulative trials 350,345.
+  silver -7.7bp (gate 4 fail; NOTE: silver data on disk is 2022-01+ only, so 'silver 2017-2023' = 2022-2023). VERDICT #169: FAIL. SNR closed on H1. Cumulative trials 350,345.
