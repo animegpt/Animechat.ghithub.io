@@ -198,3 +198,6 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - QUEUE: (1) when XAGUSD 2008-2021 finishes: rerun GSR (#170 test 15) + pre-register Williams on silver (new market);
   (2) MT5 export of M1/M5/M15 gold for SNR LTF confirmations + intraday ideas; (3) probables to watch, not trade:
   staggered H0=1 (#171), RY3 filter (#173).
+- #174 (prereg) COT gold via publicreporting.cftc.gov (host added to the environment with the user's approval; data in
+  /home/user/lab/raw/COT): hedging pressure, liquidity provision (-dMM), crowding extremes: all ~0, Holm 1.0 -> FAIL.
+  Cumulative trials 350,379. Next option without the local PC: PAXGUSDT 1m klines from data.binance.vision (2020+).

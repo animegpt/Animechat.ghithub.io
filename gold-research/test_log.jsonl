@@ -26,3 +26,4 @@
 {"id": 171, "what": "staggered Williams dev", "trials_added": 5, "file": "results/results_171.json", "date": "2026-12-07"}
 {"id": 172, "what": "Williams 4H/weekly windows", "trials_added": 4, "file": "results/results_172.json", "passes": [], "date": "2026-12-07"}
 {"id": 173, "what": "real yields RY1-3", "trials_added": 3, "file": "results/results_173.json", "passes": [], "date": "2026-12-07"}
+{"id": 174, "what": "COT gold C1-C3", "trials_added": 3, "file": "results/results_174.json", "passes": [], "date": "2026-12-07"}
