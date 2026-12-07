@@ -219,3 +219,8 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - #177 (prereg) Williams on 8 new coins (BNB DOGE ADA LINK DOT AVAX BCH TRX): 0/8 confirm -> "BTC/ETH only".
   BNB/TRX/ADA/DOGE positive but n.s.; DOT/AVAX/BCH/LINK negative. 10-coin basket Sharpe 0.57, 2024+ ~0. Cum 350,394.
   Silver download restarted (it had died at 2009-02).
+- #178 (prereg) funding rates BTC/ETH (data.binance.vision, /home/user/lab/raw/FUND): extremes & daily contrarian:
+  Holm 1.0 all -> FAIL (F1_BTC P2 +127bp t2.54 but P1 ~0, n 44).
+- #179 (prereg) weekend BTC -> Monday US500/NASDAQ/XAU: all negative -> FAIL. Cumulative trials 350,401.
+- QUEUE next: #176 when downloaded; silver Williams + GSR; then Deribit DVOL for BTC Williams sizing; gold Monday-open
+  after-gap continuation; volume (tick-volume) shocks as information.
