@@ -23,3 +23,4 @@
 {"id": 169, "what": "SNR premise + continuation silver", "trials_added": 0, "file": "results/results_169_silver.json", "date": "2026-12-07"}
 {"id": 169, "what": "AUDIT cont_1H_X2: penetration-fill disc t0.75 conf t1.22; cost x2 fail; longs only; silver -7.7bp -> FAIL", "trials_added": 0, "date": "2026-12-07"}
 {"id": 170, "what": "idea batch IM/TSM/GSR/WKG", "trials_added": 19, "file": "results/results_170.json", "passes": [], "date": "2026-12-07"}
+{"id": 171, "what": "staggered Williams dev", "trials_added": 5, "file": "results/results_171.json", "date": "2026-12-07"}

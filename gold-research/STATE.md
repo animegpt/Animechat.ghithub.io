@@ -182,3 +182,11 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   Holm 0.03, conf +3.5 t1.89) BUT audit (code/audit169.py): fill needing 1-spread penetration -> disc +1.1 t0.75,
   conf +2.2 t1.22; cost x2 -> t0.6/1.06; all gain from longs (shorts < 0) = gold drift + touch-fill optimism;
   silver -7.7bp (gate 4 fail; NOTE: silver data on disk is 2022-01+ only, so 'silver 2017-2023' = 2022-2023). VERDICT #169: FAIL. SNR closed on H1. Cumulative trials 350,345.
+- 2026-12-07 #170 (prereg) 19 literature ideas: intraday momentum (6 mkts), TSM (8), GSR, weekend-gap fade (4): 0/19
+  pass. Notable: last-hour (15-16 NY) is REVERSAL not momentum on XAU/US500/NASDAQ (as #154) but gross < spread.
+  GSR ran on incomplete silver (2008-01..03 + 2022+) -> INVALID, rerun when the XAGUSD 2008-2021 download finishes
+  (/home/user/lab/dl_xag_old.log, very throttled ~5 files/25 min). code/ideas170.py.
+- #171 (prereg) staggered Williams (window start 21/1/5/9/13 NY, frozen #112): DISC works at 21/1/5/13 (Holm < 0.005),
+  9 ~0. CONF weak everywhere; only H0=1 passes gates 1-2 (+4.0bp t1.84). Portfolio [17,1] CONF Sharpe 0.44 -> 0.76,
+  JKM t 1.33 < 2 -> gate 3 FAIL, vault not opened. Lesson: range breakout is general in gold 2004-16, weaker 2017-23.
+  Cumulative trials 350,369.
