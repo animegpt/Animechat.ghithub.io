@@ -32,3 +32,4 @@
 {"id": 177, "what": "Williams on 8 new coins", "trials_added": 8, "verdict": "BTC/ETH only", "n_confirm": 0, "basket10": {"months": 106, "sharpe": 0.57, "t": 1.69, "sharpe_2024plus": 0.01}, "date": "2026-12-07"}
 {"id": 178, "what": "funding rates F1/F2 BTC ETH", "trials_added": 4, "passes": [], "date": "2026-12-07"}
 {"id": 179, "what": "weekend BTC -> Monday", "trials_added": 3, "passes": [], "date": "2026-12-07"}
+{"id": 180, "what": "BTC DVOL sizing for BTC Williams", "trials_added": 2, "res": {"n_trades": 378, "V1": {"D": -0.124, "t": -0.32, "halves_D": {"h2122": -0.165, "h23": 1.268}, "mean_size": 1.058, "sharpe_base": 1.74, "sharpe_sized": 1.61, "holm": 1.0, "PASS_dev": false}, "V2": {"D": -0.342, "t": -1.27, "halves_D": {"h2122": 0.0, "h23": -1.696}, "mean_size": 0.944, "sharpe_base": 1.74, "sharpe_sized": 1.39, "holm": 1.0, "PASS_dev": false}}, "date": "2026-12-07"}
