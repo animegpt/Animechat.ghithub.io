@@ -256,3 +256,10 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
 - F turn of the month: positive in BOTH periods for all 3 (US500 +53/+37bp, NASDAQ +51/+44, XAU +23/+22) but t only 1.2-1.5
   (≈ 84 trades per period). Weak and well known. Not a candidate. Trials so far: 350,449.
 - All 7 ideas from the user's list are done: #186-#188. Only "probable" results; no candidate passed every gate.
+
+## 2026-12-07 new session (fresh container: data re-downloaded — gold Dukascopy H1, BTC/ETH + 11 coins Binance 1h, no new markets)
+- #189 (prereg) Williams portfolio G+B+E / G+B, inverse-vol walk-forward (250d, lag 1), DEV 2018-20 / 2021-23:
+  T1 G+B+E Sharpe 1.40 vs gold 0.91 (P1, JKM t 0.95), 0.88 vs −0.09 (P2, t 1.70 p 0.044); placebo p 0.001; cost×2 gains
+  +0.38/+0.90. T2 G+B: P1 t 0.74, P2 t 2.03. Gate 1 (Holm P1) FAIL both (0.34) -> "no proven portfolio gain", ⚠️ probable
+  (gain positive in both periods, low JKM power on 3 years). Corr G–B 0.04, G–E 0.04, B–E 0.59. Mean weights G .73/B .15/E .12.
+  No clean vault exists for these sleeves (all 2024-26 seen) -> only a forward demo could confirm. Cum trials 350,451.

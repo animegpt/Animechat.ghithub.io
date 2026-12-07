@@ -1,0 +1,140 @@
+{
+ "sleeves": {
+  "G": {
+   "P1": {
+    "sharpe": 0.908,
+    "n_trades": 478
+   },
+   "P2": {
+    "sharpe": -0.088,
+    "n_trades": 486
+   }
+  },
+  "B": {
+   "P1": {
+    "sharpe": 0.846,
+    "n_trades": 458
+   },
+   "P2": {
+    "sharpe": 1.179,
+    "n_trades": 473
+   }
+  },
+  "E": {
+   "P1": {
+    "sharpe": 1.261,
+    "n_trades": 455
+   },
+   "P2": {
+    "sharpe": 0.773,
+    "n_trades": 477
+   }
+  }
+ },
+ "tests": {
+  "T1": {
+   "P1": {
+    "days": 784,
+    "sharpe_port": 1.398,
+    "sharpe_gold": 0.908,
+    "D": 0.489,
+    "jkm_t": 0.95,
+    "p1": 0.17176917783326612,
+    "corr_port_gold": 0.586
+   },
+   "P2": {
+    "days": 781,
+    "sharpe_port": 0.876,
+    "sharpe_gold": -0.088,
+    "D": 0.964,
+    "jkm_t": 1.7,
+    "p1": 0.044108499584763435,
+    "corr_port_gold": 0.506
+   },
+   "cost_x2": {
+    "P1": 0.378,
+    "P2": 0.895
+   },
+   "mean_weights": {
+    "G": 0.729,
+    "B": 0.148,
+    "E": 0.123
+   },
+   "maxdd_port_over_sd": -16.5,
+   "maxdd_gold_over_sd": -24.7,
+   "placebo": {
+    "real_gain": 0.736,
+    "placebo_mean_gain": -0.334,
+    "p": 0.0009995002498750624
+   },
+   "holm_P1": 0.34353835566653224,
+   "gates": {
+    "g1_holm": false,
+    "g2_P2": true,
+    "g3_placebo": true,
+    "g4_cost2": true
+   },
+   "PASS_dev": false
+  },
+  "T2": {
+   "P1": {
+    "days": 784,
+    "sharpe_port": 1.192,
+    "sharpe_gold": 0.908,
+    "D": 0.284,
+    "jkm_t": 0.74,
+    "p1": 0.23107609461009077,
+    "corr_port_gold": 0.769
+   },
+   "P2": {
+    "days": 781,
+    "sharpe_port": 0.772,
+    "sharpe_gold": -0.088,
+    "D": 0.86,
+    "jkm_t": 2.03,
+    "p1": 0.021416275990947718,
+    "corr_port_gold": 0.721
+   },
+   "cost_x2": {
+    "P1": 0.16,
+    "P2": 0.833
+   },
+   "mean_weights": {
+    "G": 0.829,
+    "B": 0.171
+   },
+   "maxdd_port_over_sd": -16.5,
+   "maxdd_gold_over_sd": -24.7,
+   "placebo": {
+    "real_gain": 0.581,
+    "placebo_mean_gain": -0.215,
+    "p": 0.0034982508745627187
+   },
+   "holm_P1": 0.34353835566653224,
+   "gates": {
+    "g1_holm": false,
+    "g2_P2": true,
+    "g3_placebo": true,
+    "g4_cost2": true
+   },
+   "PASS_dev": false
+  }
+ },
+ "corr": {
+  "G": {
+   "G": 1.0,
+   "B": 0.043,
+   "E": 0.036
+  },
+  "B": {
+   "G": 0.043,
+   "B": 1.0,
+   "E": 0.587
+  },
+  "E": {
+   "G": 0.036,
+   "B": 0.587,
+   "E": 1.0
+  }
+ }
+}
