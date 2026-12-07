@@ -190,3 +190,11 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   9 ~0. CONF weak everywhere; only H0=1 passes gates 1-2 (+4.0bp t1.84). Portfolio [17,1] CONF Sharpe 0.44 -> 0.76,
   JKM t 1.33 < 2 -> gate 3 FAIL, vault not opened. Lesson: range breakout is general in gold 2004-16, weaker 2017-23.
   Cumulative trials 350,369.
+- #172 (prereg) Williams on 4H windows (XAU, BTC, ETH) and weekly (XAU): all fail (4H negative everywhere). Daily is the horizon.
+- #173 (prereg) NEW DATA: FRED DFII10 real yields (/home/user/lab/raw/FRED; cftc.gov blocks automated downloads).
+  RY1 fair-value reversion, RY2 real-yield momentum: fail. RY3 Williams kept only when side = -sign(20d dReal-yield):
+  DISC +9.0bp t2.93 Holm 0.005, CONF +3.4bp t1.10 (fail), kept - dropped > 0 both periods -> "probable", not proven.
+  Cumulative trials 350,376.
+- QUEUE: (1) when XAGUSD 2008-2021 finishes: rerun GSR (#170 test 15) + pre-register Williams on silver (new market);
+  (2) MT5 export of M1/M5/M15 gold for SNR LTF confirmations + intraday ideas; (3) probables to watch, not trade:
+  staggered H0=1 (#171), RY3 filter (#173).
