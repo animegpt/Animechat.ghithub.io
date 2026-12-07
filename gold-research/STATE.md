@@ -272,3 +272,8 @@ If the conversation ends: "اقرأ STATE.md وكمّل".
   (rules say no -> not requested).
 - #191 / #192: CANCELLED by the user before running (prereg + code kept, no results, 0 trials). User asked for invention
   with math instead -> #193 (HAR-style forecast range for Williams levels) + descriptive weekday/month table.
+- #193 (prereg) HAR-style forecast range for Williams levels (equal-weight 1/5/22-day ranges): WORSE than plain #112 on
+  all 3 (Sharpe XAU 0.71 vs 0.88 P1, 0.20 vs 0.37 P2; BTC ~equal/worse; ETH 0.63 vs 1.26) -> FAIL, Holm 1.0.
+  Lesson: yesterday's single range is not "noise" for Williams — the most recent day carries the information.
+  Descriptive weekday table (not a rule): gold Williams positive every weekday (Tue best +9.1bp t2.6); BTC/ETH Monday
+  best. Cum trials 350,458. Gold dev H1 2004-2023 re-downloaded (240 files).
